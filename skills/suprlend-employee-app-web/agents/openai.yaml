@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suprlend Employee App Web"
+  short_description: "Maintain Suprlend workforce web app safely"
+  default_prompt: "Maintain and extend the Suprlend Employee App Web (Next.js + Firebase + Twilio) while preserving domain rules, state-machine invariants, and deployment safety."

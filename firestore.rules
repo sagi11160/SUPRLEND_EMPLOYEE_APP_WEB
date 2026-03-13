@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Security is enforced at the Firebase Hosting / network layer,
+    // not via Firestore rules.  The frontend Firestore client is
+    // unauthenticated (no Firebase Auth sign-in), so rules must
+    // remain open.  See CLAUDE.md for details.
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

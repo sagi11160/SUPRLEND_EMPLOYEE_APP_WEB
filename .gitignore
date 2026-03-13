@@ -1,0 +1,29 @@
+.next/
+out/
+node_modules/
+coverage/
+dist/
+functions/lib/
+functions/node_modules/
+.firebase/
+.firebase-emulator-data/
+.env.local
+.env
+*.log
+service-account.json
+server/service-account.json
+server/whatsapp-session/
+
+# Server environment
+server/.env
+server/.env.local
+server/dist/
+
+# Build cache
+tsconfig.tsbuildinfo
+
+# Data files with PII
+*.xlsx
+
+# Windows artifacts
+nul

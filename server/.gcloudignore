@@ -1,0 +1,12 @@
+# gcloudignore - files to exclude from Cloud Build uploads
+.git
+.gitignore
+node_modules/
+dist/
+.wwebjs_cache/
+whatsapp-session/
+.env
+*.md
+test-lookup.js
+check-data.js
+check-duplicates.js

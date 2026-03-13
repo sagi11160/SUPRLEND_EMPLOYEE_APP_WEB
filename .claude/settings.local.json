@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcloud run services describe shift-manager-server --region=me-west1 --project=suprlendemployeeappweb --format=\"yaml\\(spec.template.spec.containers[0].env\\)\")",
+      "Bash(npm run build)",
+      "Bash(npx tsc --noEmit --pretty)"
+    ]
+  }
+}
